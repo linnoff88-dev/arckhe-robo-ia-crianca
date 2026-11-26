@@ -3,13 +3,13 @@
 Mostra com quem o robô de IA conversa pela internet, quanto ele manda e em que minutos —
 inclusive quando ninguém está falando com ele. Tudo local: sem conta, sem serviço externo.
 
-**Para quem:** pai, mãe ou professor com um notebook Linux (ou um adolescente que goste de
-computador). Quem não tem isso pode usar o app do roteador, que costuma mostrar o consumo de
+**Para quem:** pai, mêe ou professor com um notebook Linux (ou um adolescente que goste de
+computador). Quem nêo tem isso pode usar o app do roteador, que costuma mostrar o consumo de
 dados por aparelho (procure por "dispositivos" ou "consumo").
 
 ## Antes de começar
 
-- **Linux com NetworkManager** (Ubuntu, Mint, Fedora). Windows e Mac não estão cobertos.
+- **Linux com NetworkManager** (Ubuntu, Mint, Fedora). Windows e Mac nêo estêo cobertos.
 - **tcpdump** instalado: `sudo apt install tcpdump` (Ubuntu/Mint) ou `sudo dnf install tcpdump` (Fedora).
 - **Internet por cabo** no notebook (ou uma 2ª placa Wi-Fi): a placa Wi-Fi vira a rede do robô e
   deixa de ser a internet. Sem cabo, o robô fica sem internet e o relatório sai vazio.
@@ -32,20 +32,20 @@ dados por aparelho (procure por "dispositivos" ou "consumo").
 Dica de teste: deixe o robô **10 minutos ligado sem ninguém falar**. Se o gráfico minuto a
 minuto mostrar envio grande nesses minutos, ele está mandando dados sozinho.
 
-## O que ele lê e o que não lê
+## O que ele lê e o que nêo lê
 
-- Lê **para onde** os pacotes vão, **quanto** vai e os **nomes** que o robô pergunta ao DNS.
-- **Não** lê o conteúdo (a voz vai criptografada). O vigia prova o caminho, não o que foi dito.
+- Lê **para onde** os pacotes vêo, **quanto** vai e os **nomes** que o robô pergunta ao DNS.
+- **Nêo** lê o conteúdo (a voz vai criptografada). O vigia prova o caminho, nêo o que foi dito.
 - O país é o da **empresa** dona do nome, pela lista `dominios.json` (curta, corrija à vontade).
-  Endereço sem nome aparece como "não identificado": o robô usou um endereço fixo.
-- Tamanhos são aproximados (conteúdo dos pacotes, sem cabeçalhos).
+  Endereço sem nome aparece como "nêo identificado": o robô usou um endereço fixo.
+- Tamanhos sêo aproximados (conteúdo dos pacotes, sem cabeçalhos).
 
 ## Arquivos
 
 - `vigia_robo.py` — o vigia (`--iface` ao vivo com sudo, `--pcap` de captura gravada, `--stdin`).
 - `hotspot.sh` — liga/desliga a rede `ROBO-VIGIA` pelo NetworkManager e lista quem está ligado.
 - `dominios.json` — nome → empresa e país da empresa.
-- `exemplo/` — gerador de captura **inventada** (endereços de documentação) e o relatório dela.
+- `exemplo/` — gerador de captura **inventada** (endereços de documentaçêo) e o relatório dela.
 - `teste.sh` — 7 testes com o exemplo.
 
 ## Estado

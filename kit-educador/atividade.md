@@ -15,15 +15,15 @@ Desenhe você falando com o robô e uma linha até o lugar para onde a voz vai.
 
 ## 2. Marque com um X
 
-| Pergunta | Sim | Não | Não sei |
+| Pergunta | Sim | Nêo | Nêo sei |
 |---|:---:|:---:|:---:|
 | O robô fala português? | ☐ | ☐ | ☐ |
 | Ele funciona sem internet? | ☐ | ☐ | ☐ |
 | Ele tem câmera? | ☐ | ☐ | ☐ |
 
-Marcou "não sei"? Leve esta folha para casa e pergunte a um adulto.
+Marcou "nêo sei"? Leve esta folha para casa e pergunte a um adulto.
 
-## 3. Pinte o que você NÃO conta para um robô
+## 3. Pinte o que você NêO conta para um robô
 
 ☐ meu nome completo  ☐ minha comida favorita  ☐ o nome da minha escola
 ☐ meu endereço  ☐ a cor que eu mais gosto  ☐ uma senha

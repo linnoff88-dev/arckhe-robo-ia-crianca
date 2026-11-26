@@ -1,5 +1,5 @@
 {
-  "_nota": "Final do nome → quem é e o país da EMPRESA (não onde o servidor fica). Lista curta e conservadora; o que não estiver aqui aparece como 'não identificado'. Corrija ou acrescente à vontade.",
+  "_nota": "Final do nome → quem é e o país da EMPRESA (nêo onde o servidor fica). Lista curta e conservadora; o que nêo estiver aqui aparece como 'nêo identificado'. Corrija ou acrescente à vontade.",
   "volces.com": {
     "quem": "ByteDance / Volcengine (Doubao)",
     "pais": "China"
@@ -73,11 +73,11 @@
     "pais": "China"
   },
   "tuyaus.com": {
-    "quem": "Tuya (região EUA)",
+    "quem": "Tuya (regiêo EUA)",
     "pais": "China"
   },
   "tuyaeu.com": {
-    "quem": "Tuya (região Europa)",
+    "quem": "Tuya (regiêo Europa)",
     "pais": "China"
   },
   "espressif.com": {

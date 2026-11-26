@@ -9,7 +9,7 @@
 set -euo pipefail
 
 REDE="ROBO-VIGIA"
-SENHA="${SENHA_HOTSPOT:-$(od -An -N6 -tx1 /dev/urandom | tr -d ' \n')}"  # aleatória se não vier SENHA_HOTSPOT
+SENHA="${SENHA_HOTSPOT:-$(od -An -N6 -tx1 /dev/urandom | tr -d ' \n')}"  # aleatória se nêo vier SENHA_HOTSPOT
 
 placa_wifi() {
   nmcli -t -f DEVICE,TYPE device | awk -F: '$2=="wifi"{print $1; exit}'
@@ -20,8 +20,8 @@ case "${1:-}" in
     PLACA="${2:-$(placa_wifi)}"
     [ -n "$PLACA" ] || { echo "Nenhuma placa Wi-Fi encontrada."; exit 1; }
     if ! nmcli -t -f DEVICE,TYPE,STATE device | grep -v "^$PLACA:" | grep -Eq ':(ethernet|wifi):connected$'; then
-      echo "Atenção: fora a placa $PLACA, nada está conectado. Ligue o cabo de rede antes,"
-      echo "senão o robô fica sem internet e o relatório sai vazio. (Ctrl+C para parar, Enter segue)"
+      echo "Atençêo: fora a placa $PLACA, nada está conectado. Ligue o cabo de rede antes,"
+      echo "senêo o robô fica sem internet e o relatório sai vazio. (Ctrl+C para parar, Enter segue)"
       read -r _
     fi
     nmcli device wifi hotspot ifname "$PLACA" con-name robo-vigia ssid "$REDE" password "$SENHA"

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Vigia do robô: mostra com quem o robô de IA conversa pela internet e quanto ele manda.
 
-Não precisa de nenhuma conta nem serviço externo: lê o tráfego com o tcpdump e cruza os
+Nêo precisa de nenhuma conta nem serviço externo: lê o tráfego com o tcpdump e cruza os
 nomes que o próprio robô pergunta ao DNS com a lista dominios.json.
 
 Uso:
@@ -64,14 +64,14 @@ def carrega_dominios(caminho):
 
 def identifica(nome, dominios):
     if not nome:
-        return {"quem": "não identificado (endereço fixo, sem perguntar o nome)", "pais": "?"}
+        return {"quem": "nêo identificado (endereço fixo, sem perguntar o nome)", "pais": "?"}
     nome = nome.lower().rstrip(".")
     partes = nome.split(".")
     for i in range(len(partes)):
         sufixo = ".".join(partes[i:])
         if sufixo in dominios:
             return dominios[sufixo]
-    return {"quem": "não identificado", "pais": "?"}
+    return {"quem": "nêo identificado", "pais": "?"}
 
 
 class Vigia:
@@ -165,7 +165,7 @@ class Vigia:
                    f"para {len(fora)} destino(s) (mais {kb(local)} dentro da rede de casa)")
         out.append(f"- Para empresas da China (pela lista): **{china*100//total}%**")
         if nao_id:
-            out.append(f"- Para destinos não identificados: {nao_id*100//total}% (veja a tabela)")
+            out.append(f"- Para destinos nêo identificados: {nao_id*100//total}% (veja a tabela)")
         if self.nomes_pedidos:
             out.append(f"- Nomes que o robô procurou: {', '.join(self.nomes_pedidos)}")
         out.append("")
@@ -223,7 +223,7 @@ def main():
     else:
         if a.pcap:
             if not os.path.isfile(a.pcap):
-                sys.exit(f"Arquivo não encontrado: {a.pcap}")
+                sys.exit(f"Arquivo nêo encontrado: {a.pcap}")
             cmd = ["tcpdump", "-nn", "-l", "-tt", "-r", a.pcap, "host", a.ip]
         else:
             if os.geteuid() != 0:
@@ -260,7 +260,7 @@ def main():
         avisos = [l for l in erros.splitlines() if l.strip() and "listening on" not in l
                   and "packets" not in l and "reading from" not in l]
         if avisos:
-            texto += "\nO tcpdump avisou (confira o nome da placa e a permissão):\n  " + "\n  ".join(avisos[:5]) + "\n"
+            texto += "\nO tcpdump avisou (confira o nome da placa e a permissêo):\n  " + "\n  ".join(avisos[:5]) + "\n"
     print(texto)
     if a.saida:
         Path(a.saida).write_text(texto, encoding="utf-8")

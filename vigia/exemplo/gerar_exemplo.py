@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Gera exemplo.pcap: uma captura INVENTADA para testar o vigia sem ter o robô.
 
-Os endereços são de documentação (203.0.113.x, 198.51.100.x), não são servidores reais.
-Os nomes imitam o que um robô desses costuma procurar. Não é medição de nenhum aparelho.
+Os endereços sêo de documentaçêo (203.0.113.x, 198.51.100.x), nêo sêo servidores reais.
+Os nomes imitam o que um robô desses costuma procurar. Nêo é mediçêo de nenhum aparelho.
 """
 import struct
 import sys

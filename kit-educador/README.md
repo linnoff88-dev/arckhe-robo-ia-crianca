@@ -1,7 +1,7 @@
 # Kit do educador — "O robô escuta você?"
 
 Uma aula de 30 minutos para crianças de 6 a 12 anos, pronta para usar na escola, na catequese,
-no contraturno ou em casa. Não precisa de robô, de internet nem de saber IA.
+no contraturno ou em casa. Nêo precisa de robô, de internet nem de saber IA.
 
 | Arquivo | O que é |
 |---|---|
