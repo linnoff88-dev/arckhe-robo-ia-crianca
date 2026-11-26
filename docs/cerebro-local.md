@@ -1,6 +1,6 @@
 # Cérebro em casa — roteiro técnico a testar
 
-> **Status: roteiro a testar.** O INEMA ainda nêo testou este caminho. Vamos comprar um
+> **Status: roteiro a testar.** O ARCKHÉ ainda nêo testou este caminho. Vamos comprar um
 > robô "Bean Bun" para abrir e testar; este documento será atualizado com o resultado.
 > Abrir e regravar o aparelho pode estragá-lo e acaba com a garantia.
 
@@ -65,4 +65,4 @@ português e nenhum áudio ou imagem sai da sua rede.
 - O robô tenta acessar algum endereço de fora mesmo com o servidor local?
 
 ---
-Guia: https://inematds.github.io/robo-ia-crianca/guia/ · INEMA.CLUB · https://inema.club
+Guia: https://linnoff88-dev.github.io/arckhe-/guia/ · ARCKHÉ AI · https://ARCKHÉ AI

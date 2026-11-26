@@ -22,7 +22,7 @@ cover the camera, keep it **out of the bedroom at night**, and use it **with an 
 The children agreed: **don’t tell a robot your full name, school, address, or password.**
 
 Full guide and printable checklist (free):
-https://inematds.github.io/robo-ia-crianca/guia/en/
+https://linnoff88-dev.github.io/arckhe-/guia/en/
 
 Thank you!
 ______________________ (teacher)

@@ -3,7 +3,7 @@
 Imprima e leve na hora de comprar (ou mande as perguntas para o vendedor).
 Se o vendedor nêo souber responder, isso já é uma resposta.
 
-Guia completo: https://inematds.github.io/robo-ia-crianca/guia/
+Guia completo: https://linnoff88-dev.github.io/arckhe-/guia/
 
 ## Antes de comprar
 
@@ -28,4 +28,4 @@ Guia completo: https://inematds.github.io/robo-ia-crianca/guia/
 - [ ] **Desligar da tomada** (ou tirar a bateria) quando nêo estiver em uso.
 
 ---
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://ARCKHÉ AI

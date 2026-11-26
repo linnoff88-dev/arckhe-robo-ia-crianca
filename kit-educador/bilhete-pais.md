@@ -23,7 +23,7 @@ tape a câmera, deixe-o **fora do quarto à noite** e use **com um adulto por pe
 As crianças combinaram: **para robô nêo se conta nome completo, escola, endereço nem senha.**
 
 Guia completo e checklist para imprimir (grátis):
-https://inematds.github.io/robo-ia-crianca/guia/
+https://linnoff88-dev.github.io/arckhe-/guia/
 
 Obrigado(a)!
 ______________________ (professor/a)

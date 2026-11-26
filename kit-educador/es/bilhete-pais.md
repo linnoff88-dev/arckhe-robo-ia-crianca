@@ -23,7 +23,7 @@ cubran la cámara, déjenlo **fuera del dormitorio por la noche** y úsenlo **co
 Los niños acordaron: **a un robot no se le dice el nombre completo, la escuela, la dirección ni la contraseña.**
 
 Guía completa y lista de verificación para imprimir (gratis):
-https://inematds.github.io/robo-ia-crianca/guia/es/
+https://linnoff88-dev.github.io/arckhe-/guia/es/
 
 ¡Gracias!
 ______________________ (profesor/a)
