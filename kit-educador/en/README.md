@@ -15,6 +15,6 @@ A 30-minute lesson for children ages 6 to 12, ready to use at school, in faith f
 2. 🧠 Print the poster, one activity sheet per child, and the notes (`imprimir.html` → Print).
 3. 🧠 Set out a long piece of string.
 4. 🧠 Teach the lesson (30 min) and send the note home.
-5. 🧠 (optional, ages 10–12) Show the sample report from the [network monitor](https://github.com/linnoff88-dev/robo-ia-crianca/blob/main/vigia/README.en.md) — it’s made up, so let the class know.
+5. 🧠 (optional, ages 10–12) Show the sample report from the [network monitor](https://github.com/linnoff88-dev/arckhe-robo-ia-crianca/blob/main/vigia/README.en.md) — it’s made up, so let the class know.
 
 Versions: [PT](../) · [EN](../en/) · [ES](../es/). Parent guide: https://linnoff88-dev.github.io/arckhe-/guia/en/

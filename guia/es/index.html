@@ -261,7 +261,7 @@
 <section id="checklist"><div class="wrap">
   <span class="chip">Checklist antes de comprar</span>
   <h2>Pregúntale al vendedor (o busca la respuesta en el anuncio)</h2>
-  <p class="sub">Si el vendedor no sabe responder, eso ya es una respuesta. Versión para imprimir: <a href="https://github.com/linnoff88-dev/robo-ia-crianca/blob/main/docs/checklist.md" target="_blank" rel="noopener">docs/checklist.md</a> (en portugués).</p>
+  <p class="sub">Si el vendedor no sabe responder, eso ya es una respuesta. Versión para imprimir: <a href="https://github.com/linnoff88-dev/arckhe-robo-ia-crianca/blob/main/docs/checklist.md" target="_blank" rel="noopener">docs/checklist.md</a> (en portugués).</p>
   <ul class="check">
     <li><b>¿Habla portugués?</b><span>No basta con que diga «compatible con varios idiomas». Pide la lista.</span></li>
     <li><b>¿Qué aplicación usa?</b><span>Busca la app en la tienda y lee las reseñas y los permisos que pide.</span></li>
@@ -294,7 +294,7 @@
   <span class="chip">Camino maker</span>
   <h2>Cerebro en casa: el robot habla portugués y nada sale de tu red</h2>
   <div class="alerta"><strong>Guía por probar.</strong> ARCKHÉ todavía no ha probado este método. Vamos a comprar un Bean Bun para abrirlo y probarlo, y actualizaremos esta guía con el resultado. Abrir y reprogramar el dispositivo puede dañarlo y anula la garantía.</div>
-  <p class="sub">Esta parte es para adolescentes o adultos con algo de experiencia en electrónica. Si no es tu caso, puedes saltártela. La idea es mantener el cuerpo barato del robot y cambiar el cerebro en la nube por uno que funcione en una computadora de tu casa. Guía técnica completa: <a href="https://github.com/linnoff88-dev/robo-ia-crianca/blob/main/docs/cerebro-local.md" target="_blank" rel="noopener">docs/cerebro-local.md</a> (en portugués).</p>
+  <p class="sub">Esta parte es para adolescentes o adultos con algo de experiencia en electrónica. Si no es tu caso, puedes saltártela. La idea es mantener el cuerpo barato del robot y cambiar el cerebro en la nube por uno que funcione en una computadora de tu casa. Guía técnica completa: <a href="https://github.com/linnoff88-dev/arckhe-robo-ia-crianca/blob/main/docs/cerebro-local.md" target="_blank" rel="noopener">docs/cerebro-local.md</a> (en portugués).</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Ábrelo y confirma qué placa tiene</h3>
@@ -331,7 +331,7 @@
   </div>
   <div class="cta" style="margin-top:20px">
     <a class="btn" href="../../kit-educador/es/imprimir.html" target="_blank" rel="noopener">Imprimir cartel, actividad y nota</a>
-    <a class="btn ghost" href="https://github.com/linnoff88-dev/robo-ia-crianca/blob/main/kit-educador/es/aula.md" target="_blank" rel="noopener">Plan completo de la clase</a>
+    <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-robo-ia-crianca/blob/main/kit-educador/es/aula.md" target="_blank" rel="noopener">Plan completo de la clase</a>
   </div>
 </div></section>
 
@@ -343,7 +343,7 @@
     <h3>La laptop se convierte en la Wi-Fi del robot</h3>
     <p>El script activa una red llamada ROBO-VIGIA en la laptop. En la aplicación del robot, cambia su Wi-Fi a esa red: así todo el tráfico pasa por la laptop. Antes, conecta la laptop a internet <strong>por cable</strong> (la tarjeta Wi-Fi se convierte en la red del robot) e instala tcpdump (<code>sudo apt install tcpdump</code>).</p>
 <pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-ia-crianca.git</span>
-<span class="k">cd</span> robo-ia-crianca/vigia
+<span class="k">cd</span> arckhe-robo-ia-crianca/vigia
 <span class="k">./hotspot.sh</span> --ligar
 <span class="k">./hotspot.sh</span> --clientes   <span class="c"># muestra la dirección del robot, ej.: 10.42.0.50</span></pre>
   </div></div>
@@ -360,7 +360,7 @@
 | ark.cn-beijing.volces.com | ByteDance / Volcengine (Doubao) | China            |   3.1 KB |
 | 198.51.100.77             | no identificado (dirección fija)| ?                |   2.3 KB |</pre>
   </div></div>
-  <div class="alerta"><strong>Estado:</strong> probado con una captura de ejemplo inventada (7 pruebas en <code>vigia/teste.sh</code>). El hotspot y la captura en vivo con un robot real todavía se probarán con el Bean Bun. Detalles: <a href="https://github.com/linnoff88-dev/robo-ia-crianca/blob/main/vigia/README.es.md" target="_blank" rel="noopener">vigia/</a>.</div>
+  <div class="alerta"><strong>Estado:</strong> probado con una captura de ejemplo inventada (7 pruebas en <code>vigia/teste.sh</code>). El hotspot y la captura en vivo con un robot real todavía se probarán con el Bean Bun. Detalles: <a href="https://github.com/linnoff88-dev/arckhe-robo-ia-crianca/blob/main/vigia/README.es.md" target="_blank" rel="noopener">vigia/</a>.</div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
@@ -377,7 +377,7 @@
     <div class="card"><h3>📊 Informe semanal</h3><p>Tiempo de uso, temas más hablados y alertas.</p></div>
     <div class="card"><h3>🗑️ Borrar todo</h3><p>Un botón borra el historial. Los datos son de la familia.</p></div>
   </div>
-  <p class="sub" style="margin-top:16px">Orden: comprar y abrir un Bean Bun → cerebro en casa con la red bloqueada → medir con el vigía de red que no salga nada → armar el panel, empezando por el historial. Roadmap completo: <a href="https://github.com/linnoff88-dev/robo-ia-crianca/blob/main/ROADMAP.es.md" target="_blank" rel="noopener">ROADMAP.es.md</a>.</p>
+  <p class="sub" style="margin-top:16px">Orden: comprar y abrir un Bean Bun → cerebro en casa con la red bloqueada → medir con el vigía de red que no salga nada → armar el panel, empezando por el historial. Roadmap completo: <a href="https://github.com/linnoff88-dev/arckhe-robo-ia-crianca/blob/main/ROADMAP.es.md" target="_blank" rel="noopener">ROADMAP.es.md</a>.</p>
 </div></section>
 
 <section id="compara"><div class="wrap">

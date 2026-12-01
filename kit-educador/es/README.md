@@ -16,6 +16,6 @@ en actividades después de clases o en casa. No hace falta tener un robot ni int
 2. 🧠 Imprime el cartel, 1 actividad por niño y las notas (`imprimir.html` → Imprimir).
 3. 🧠 Prepara un cordón largo.
 4. 🧠 Da la clase (30 min) y envía la nota a casa.
-5. 🧠 (opcional, de 10 a 12 años) Muestra el informe de ejemplo del [vigía de red](https://github.com/linnoff88-dev/robo-ia-crianca/blob/main/vigia/README.es.md) — es inventado; avísale al grupo.
+5. 🧠 (opcional, de 10 a 12 años) Muestra el informe de ejemplo del [vigía de red](https://github.com/linnoff88-dev/arckhe-robo-ia-crianca/blob/main/vigia/README.es.md) — es inventado; avísale al grupo.
 
 Versiones: [PT](../) · [EN](../en/) · [ES](../es/). Guía para los padres: https://linnoff88-dev.github.io/arckhe-/guia/es/

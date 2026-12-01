@@ -1,8 +1,8 @@
 ï»¿# RobêÂ´ de IA para crianêÂ§a: o que vocêÂª precisa saber antes de comprar
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -60,6 +60,6 @@ ConteêÂºdo educativo do ARCKHÉ. NêÂ£o citamos marcas de vendedores ne
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
