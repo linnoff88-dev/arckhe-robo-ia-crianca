@@ -65,4 +65,4 @@ português e nenhum áudio ou imagem sai da sua rede.
 - O robô tenta acessar algum endereço de fora mesmo com o servidor local?
 
 ---
-Guia: https://linnoff88-dev.github.io/arckhe-/guia/ · ARCKHÉ AI · https://ARCKHÉ AI
+Guia: https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/ · ARCKHÉ AI · https://ARCKHÉ AI

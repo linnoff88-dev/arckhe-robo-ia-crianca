@@ -33,4 +33,4 @@ Marcou "nêo sei"? Leve esta folha para casa e pergunte a um adulto.
 Quando o robô perguntar uma coisa estranha, eu ______________________________.
 
 ---
-ARCKHÉ AI · Guia para os pais: https://linnoff88-dev.github.io/arckhe-/guia/
+ARCKHÉ AI · Guia para os pais: https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/

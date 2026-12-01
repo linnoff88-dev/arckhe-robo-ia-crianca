@@ -33,4 +33,4 @@ Marked “I don't know”? Take this sheet home and ask an adult.
 When the robot asks something strange, I ______________________________.
 
 ---
-ARCKHÉ AI · Guide for parents: https://linnoff88-dev.github.io/arckhe-/guia/en/
+ARCKHÉ AI · Guide for parents: https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/en/

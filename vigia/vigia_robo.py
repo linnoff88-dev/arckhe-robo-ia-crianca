@@ -186,7 +186,7 @@ class Vigia:
             out.append(f"{hora}  {barra} {kb(self.por_minuto[minuto])}")
         out.append("```")
         out.append("\nTamanhos aproximados (conteúdo dos pacotes, sem cabeçalhos). "
-                   "Lista de nomes: dominios.json. Guia: https://linnoff88-dev.github.io/arckhe-/guia/")
+                   "Lista de nomes: dominios.json. Guia: https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/")
         return "\n".join(out) + "\n"
 
 

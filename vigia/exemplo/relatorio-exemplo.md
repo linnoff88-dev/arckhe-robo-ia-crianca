@@ -30,4 +30,4 @@ Se aparece envio em minutos em que ninguém falou com o robô, ele está mandand
 05:05  █ 900 B
 ```
 
-Tamanhos aproximados (conteúdo dos pacotes, sem cabeçalhos). Lista de nomes: dominios.json. Guia: https://linnoff88-dev.github.io/arckhe-/guia/
+Tamanhos aproximados (conteúdo dos pacotes, sem cabeçalhos). Lista de nomes: dominios.json. Guia: https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/

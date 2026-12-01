@@ -33,4 +33,4 @@ Dibújate hablando con el robot y traza una línea hasta el lugar al que va tu v
 Cuando el robot me pregunte algo extraño, yo ______________________________.
 
 ---
-ARCKHÉ AI · Guía para padres: https://linnoff88-dev.github.io/arckhe-/guia/es/
+ARCKHÉ AI · Guía para padres: https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/es/

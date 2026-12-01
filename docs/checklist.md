@@ -3,7 +3,7 @@
 Imprima e leve na hora de comprar (ou mande as perguntas para o vendedor).
 Se o vendedor nêo souber responder, isso já é uma resposta.
 
-Guia completo: https://linnoff88-dev.github.io/arckhe-/guia/
+Guia completo: https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/
 
 ## Antes de comprar
 
