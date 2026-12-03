@@ -49,4 +49,4 @@ Who does what: 🧠 session with Nei · ⚙️ script/timer · 🤖 `claude -p`
 Educational content from ARCKHÉ. We don’t name seller brands or link to listings. ARCKHÉ has not yet tested the “brain at home” approach.
 
 ---
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

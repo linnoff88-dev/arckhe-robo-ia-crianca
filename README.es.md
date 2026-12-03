@@ -49,4 +49,4 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script/timer · 🤖 `claude -p`
 Contenido educativo de ARCKHÉ. No mencionamos marcas de vendedores ni enlaces a anuncios. ARCKHÉ todavía no ha probado la opción del «cerebro en casa».
 
 ---
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
