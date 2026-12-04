@@ -4,7 +4,7 @@ A 30-minute lesson for children ages 6 to 12, ready to use at school, in faith f
 
 | File | What it is |
 |---|---|
-| [`imprimir.html`](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/arckhe-/kit-educador/en/imprimir.html) | **Open and print**: an A4 poster with 3 questions, an activity sheet, and 2 parent notes per page |
+| [`imprimir.html`](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/kit-educador/en/imprimir.html) | **Open and print**: an A4 poster with 3 questions, an activity sheet, and 2 parent notes per page |
 | [`aula.md`](aula.md) | The lesson plan in 4 parts (opening, string activity, 3 questions, ground rules) |
 | [`atividade.md`](atividade.md) | The activity sheet in text form (to adapt) |
 | [`bilhete-pais.md`](bilhete-pais.md) | The note in text form, to paste into a planner or WhatsApp group |

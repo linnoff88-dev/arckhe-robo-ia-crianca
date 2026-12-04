@@ -5,7 +5,7 @@ en actividades después de clases o en casa. No hace falta tener un robot ni int
 
 | Archivo | Qué es |
 |---|---|
-| [`imprimir.html`](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/arckhe-/kit-educador/es/imprimir.html) | **Abre e imprime**: cartel A4 con las 3 preguntas, hoja de actividad y 2 notas para los padres por hoja |
+| [`imprimir.html`](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/kit-educador/es/imprimir.html) | **Abre e imprime**: cartel A4 con las 3 preguntas, hoja de actividad y 2 notas para los padres por hoja |
 | [`aula.md`](aula.md) | Plan de la clase en 4 partes (apertura, juego del cordón, 3 preguntas, acuerdos) |
 | [`atividade.md`](atividade.md) | La hoja de actividad en texto (para adaptar) |
 | [`bilhete-pais.md`](bilhete-pais.md) | La nota en texto, para pegar en la agenda o enviar al grupo de WhatsApp |

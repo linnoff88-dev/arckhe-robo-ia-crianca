@@ -21,7 +21,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 | [`guia/`](guia/) | The guide in PT, EN, and ES (GitHub Pages) |
 | [`docs/checklist.md`](docs/checklist.md) | Printable checklist: before buying and if you’ve already bought one |
 | [`docs/cerebro-local.md`](docs/cerebro-local.md) | Technical guide **to be tested** for running the robot’s brain at home |
-| [`kit-educador/en/`](kit-educador/en/) | 30-minute lesson for ages 6–12 + [printable sheets](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/arckhe-/kit-educador/en/imprimir.html) (PT/EN/ES) |
+| [`kit-educador/en/`](kit-educador/en/) | 30-minute lesson for ages 6–12 + [printable sheets](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/kit-educador/en/imprimir.html) (PT/EN/ES) |
 | [`vigia/`](vigia/) | Network monitor: who the robot talks to and how much it sends (`./teste.sh` runs without a robot) |
 | [`ROADMAP.md`](ROADMAP.en.md) | Planned stages and parental controls |
 | [`capa/capa.png`](capa/capa.png) | ARCKHÉ catalog cover |

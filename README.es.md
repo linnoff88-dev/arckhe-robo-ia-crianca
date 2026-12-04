@@ -21,7 +21,7 @@ Guía completa (página de presentación + paso a paso): **https://linnoff88-dev
 | [`guia/`](guia/) | La guía en PT, EN y ES (GitHub Pages) |
 | [`docs/checklist.md`](docs/checklist.md) | Lista de verificación para imprimir: antes de comprar y si ya compraste |
 | [`docs/cerebro-local.md`](docs/cerebro-local.md) | Guía técnica **pendiente de probar** para ejecutar el cerebro del robot en casa |
-| [`kit-educador/es/`](kit-educador/es/) | Clase de 30 min para niños de 6 a 12 años + [hojas para imprimir](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/arckhe-/kit-educador/es/imprimir.html) (PT/EN/ES) |
+| [`kit-educador/es/`](kit-educador/es/) | Clase de 30 min para niños de 6 a 12 años + [hojas para imprimir](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/kit-educador/es/imprimir.html) (PT/EN/ES) |
 | [`vigia/`](vigia/) | Monitor de red: con quién se comunica el robot y cuánto envía (`./teste.sh` funciona sin robot) |
 | [`ROADMAP.md`](ROADMAP.es.md) | Etapas y control parental planificado |
 | [`capa/capa.png`](capa/capa.png) | Portada del catálogo de ARCKHÉ |
