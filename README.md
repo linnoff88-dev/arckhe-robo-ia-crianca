@@ -42,11 +42,11 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p`
 10. ⚙️ **Vigia de rede** — `cd vigia && ./teste.sh` (7 testes com captura inventada); ao vivo: `./hotspot.sh --ligar` → `sudo python3 vigia_robo.py --iface <placa> --ip <robô>`.
 11. 🧠 **Teste do cérebro em casa** (pendente) — comprar um Bean Bun, abrir, seguir `docs/cerebro-local.md` e atualizar guia + docs com o resultado.
 12. 🧠 **Controle dos pais** (planejado) — ver [`ROADMAP.md`](ROADMAP.md); depende do passo 11.
-13. 🧠 **Portal e Telegram** — feitos fora deste repo (portal https://linnoff88-dev.github.io/arckhe-robo-ia-crianca, tópico ARCKHÉ AI.ROBOT).
+13. 🧠 **Portal e Telegram** — feitos fora deste repo (portal https://linnoff88-dev.github.io/arckhe-robo-ia-crianca,/ tópico ARCKHÉ AI.ROBOT).
 
 ## Aviso
 
 Conteúdo educativo do ARCKHÉ AI. Não citamos marcas de vendedores nem links de anúncios. O caminho "cérebro em casa" ainda não foi testado pelo ARCKHÉ AI.
 
 ---
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/)
