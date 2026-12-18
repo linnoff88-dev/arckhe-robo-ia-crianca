@@ -49,4 +49,4 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p`
 Conteúdo educativo do ARCKHÉ AI. Não citamos marcas de vendedores nem links de anúncios. O caminho "cérebro em casa" ainda não foi testado pelo ARCKHÉ AI.
 
 ---
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-robo-ia-crianca/guia/)
